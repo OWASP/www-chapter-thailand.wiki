@@ -1,0 +1,26 @@
+Welcome to OWASP Thailand Chapter Home Page.
+Open Web Application Security Project is an open source, professional gathering for the purpose of information sharing and dissemination of information on the current security environment of software including web sites, applications technologies and processes that promote secure software development and software community. The OWASP Foundation supports the activities of OWASP worldwide as a non profit organization.
+
+OWASP Thailand Chapter is engaged in security awareness activities nationwide, including support for chapter establishment throughout the country, and especially in areas where there are no chapters. We also collaborate with the global OWASP community on products that can be used nationwide, that is, various translation projects. Deliverables are used by government or administrative organizations, educational institutions, companies, organizations, etc. Anyone living in any area can participate in OWASP Thailand.
+
+How to join OWASP Thailand Chapter
+Please participate in the events sponsored and participated by OWASP Thailand that is normally held at SEC.
+As a local chapter meeting, we hold OWASP Day once a year.
+Request for lecturer dispatch: We accept requests for lectures in a wide open space.
+Membership system / Chapter sponsorship
+The activities of each OWASP Project and chapter are all made up of unpaid volunteers, including leaders. These are covered by contributions such as membership fees and sponsorship by chapter supporters.
+
+Membership system Please see the Membership page on OWASP.org.
+Companies / Groups: $ 5,000 per year. Allocation of support projects can be done in this range. Please specify the OWASP Thailand Chapter.
+Brand listing on the Membership page. Posting on Thailand site. (If you have allocated to OWASP Thailand)
+Benefits at OWASP Global Events
+Individuals: $ 50 (Global) / $ 500 (Lifetime) per year
+owasp.org Email address assignment
+Member-only news delivery
+Participation in OWASP organization's vote
+We may also offer priority admission to local meetings.
+Local sponsorship
+In addition to the membership system above, we are accepting donations to support OWASP Thailand Chapter.
+Apply through the OWASP Foundation: For more information, see Local Chapter Supporter and apply for donation.
+Academic Supporter System University / Educational Institution
+There is no cost for this, but it will be a collaboration such as promotion of utilization for lessons at the university. If you are interested, please contact the leader.
